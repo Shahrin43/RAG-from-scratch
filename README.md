@@ -1,7 +1,5 @@
-#Documenting understanding of RAG principles through this prooject
+## Documenting understanding of RAG principles through this prooject
 This project was built to understand RAG and gain more idea about forming and generation of RAG.
-
-
 # RAG From Scratch
 
 LLMs are trained on a large but fixed corpus of data, limiting their ability to reason about private or recent information. Fine-tuning is one way to mitigate this, but is often [not well-suited for factual recall](https://www.anyscale.com/blog/fine-tuning-is-for-form-not-facts) and [can be costly](https://www.glean.com/blog/how-to-build-an-ai-assistant-for-the-enterprise).
