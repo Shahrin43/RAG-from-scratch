@@ -1,5 +1,5 @@
 #Documenting understanding of RAG principles through this prooject
-
+This project was built to understand RAG and gain more idea about forming and generation of RAG.
 
 
 # RAG From Scratch
